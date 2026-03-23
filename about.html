@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Daria M - About Me</title>
+  <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">Daria M.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Me</a></li>
+      <li><a href="future.html">My Future Self</a></li>
+      <li><a href="experiences.html">Experiences</a></li>
+      <li><a href="contact.html">Contact & Reflection</a></li>
+    </ul>
+  </nav>
+
+  <div class="page-header">
+    <h1>About Me</h1>
+    <p>Getting to know who I am — my background, education, skills, and what drives me every day.</p>
+  </div>
+
+  <section class="section" style="background: #fff;">
+    <div class="two-col">
+      <div style="height: 440px; border-radius: 12px; overflow: hidden; border: 1px solid #ddd;">
+        <img src="aboutme.jpg" alt="Daria" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div>
+        <h2 style="font-family: 'Playfair Display', serif; font-size: 36px; margin-bottom: 20px;">Who I Am</h2>
+        <p style="font-size: 16px; color: #555; margin-bottom: 16px;">I'm Daria, a student at the University of Illinois Urbana-Champaign studying Information Sciences. I transferred here as a junior in Spring 2025 and have been loving every moment. I've already founded a Web Design & Sketching Club and I'm involved in Design for Innovation and the Russian Speaking Club — since I am Russian!</p>
+        <p style="font-size: 16px; color: #555; margin-bottom: 16px;">I'm driven and passionate about creating designs that fulfill human needs. I love analyzing data, using research to understand what people actually want, and building products specifically for them. My dream is to improve government websites — they're all so hard to use, and I hope that one day they'll be intuitive and accessible for everyone.</p>
+        <p style="font-size: 16px; color: #555;">When I'm not studying, you can find me going to cafés, sketching, and learning something new — especially with AI tools.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <h2>My Skills</h2>
+      <p>A mix of technical and creative abilities I've built throughout my academic journey.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-icon">💻</div>
+        <h3>Technical Skills</h3>
+        <p>Programming, web development, data analysis, and working with various software tools and platforms.</p>
+        <div class="skills-list">
+          <span class="skill-tag">HTML/CSS</span>
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Figma</span>
+          <span class="skill-tag">Data Analysis</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎨</div>
+        <h3>Design Skills</h3>
+        <p>UI/UX design, prototyping, visual communication, and applying human-centered design principles.</p>
+        <div class="skills-list">
+          <span class="skill-tag">UI/UX Design</span>
+          <span class="skill-tag">Prototyping</span>
+          <span class="skill-tag">Visual Design</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧠</div>
+        <h3>Soft Skills</h3>
+        <p>Problem-solving, teamwork, communication, and the ability to adapt to new challenges quickly.</p>
+        <div class="skills-list">
+          <span class="skill-tag">Problem Solving</span>
+          <span class="skill-tag">Teamwork</span>
+          <span class="skill-tag">Communication</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background: #fff;">
+    <div class="section-header">
+      <h2>My Personal Pitch</h2>
+    </div>
+    <div class="pitch-section">
+      <div class="pitch-sentences">
+        <p>Driven by curiosity, exploring new things every day.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Scrolling Gallery -->
+  <section style="padding: 60px 0; background: #fff; overflow: hidden;">
+    <div class="section-header" style="padding: 0 80px;">
+      <h2>Gallery</h2>
+    </div>
+    <div style="display: flex; gap: 24px; overflow-x: auto; padding: 0 80px 24px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;">
+      <div style="flex-shrink: 0; width: 400px; height: 300px; border-radius: 12px; overflow: hidden; scroll-snap-align: start; border: 1px solid #ddd;">
+        <img src="photography.jpg" alt="Photography" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div style="flex-shrink: 0; width: 400px; height: 300px; border-radius: 12px; overflow: hidden; scroll-snap-align: start; border: 1px solid #ddd;">
+        <img src="family.jpg" alt="Family" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div style="flex-shrink: 0; width: 400px; height: 300px; border-radius: 12px; overflow: hidden; scroll-snap-align: start; border: 1px solid #ddd;">
+        <img src="hiking.jpg" alt="Hiking" style="width: 100%; height: 100%; object-fit: cover;">
+      </div>
+      <div style="flex-shrink: 0; width: 400px; height: 300px; border-radius: 12px; overflow: hidden; scroll-snap-align: start; border: 1px solid #ddd; position: relative;">
+        <video autoplay muted loop playsinline style="width: 100%; height: 100%; object-fit: cover;">
+          <source src="sketching.mov" type="video/mp4">
+        </video>
+        <div style="position: absolute; bottom: 12px; left: 12px; background: rgba(255,255,255,0.9); padding: 4px 12px; border-radius: 6px; font-size: 12px; color: #2c2c2c;">Sketching</div>
+      </div>
+    </div>
+  </section>
+
+
+</body>
+</html>
